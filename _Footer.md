@@ -1,1 +1,1 @@
-Reference for writing GitHub wiki
+[Reference for writing GitHub wiki](https://github.com/MyHoneyBadger/awesome-github-wiki?tab=readme-ov-file)
