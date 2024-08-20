@@ -10,6 +10,15 @@ Currently using:
 
 ## Project Folder Structure
 
+| Folder/File    | Description                           |
+|----------------|---------------------------------------|
+| app            | App Router folder                     |
+| pages          | Pages Router folder                   |
+| public         | Static assets folder                  |
+| src            | Optional application source folder    |
+| next.config.js | Next.js configuration file            |
+| package.json   | Project dependencies and scripts file |
+
 ## Project Component Organization
 
 ## Styling
