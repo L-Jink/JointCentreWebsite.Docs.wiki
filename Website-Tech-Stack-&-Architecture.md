@@ -10,8 +10,6 @@ Currently using:
 
 ## Project Folder Structure
 
-Placeholder Content
-
 ## Project Component Organization
 
 ## Styling
@@ -23,4 +21,4 @@ Placeholder Content
 ### References:
 
 1. [Next.js 14 Project Structure: Best Practices](https://nextjsstarter.com/blog/nextjs-14-project-structure-best-practices/)
-2. []()
+2. [Typescript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
